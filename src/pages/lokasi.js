@@ -68,7 +68,7 @@ export default function Lokasi() {
 
                         {/* INSTAGRAM */}
                         <a
-                            href="https://instagram.com/mini_vapestore"
+                            href="https://instagram.com/mvs_minivapestore"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="border border-white text-white font-bold px-8 py-3 rounded-xl hover:bg-white hover:text-highlight transition-all"
