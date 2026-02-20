@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background: #242629;
+  --color-headline: #fffffe;
+  --color-sub-headline: #94a1b2;
+  --color-card-bg: #16161a;
+  --color-card-heading: #fffffe;
+  --color-card-paragraph: #94a1b2;
+  --color-highlight: #7f5af0;
+  --color-secondary: #72757e;
+  --color-tertiary: #2cb67d;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  background-color: var(--color-background);
+  color: var(--color-headline);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-sub-headline);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-headline);
+}
+
+.text-sub {
+  color: var(--color-sub-headline);
+}
+
+.card {
+  background-color: var(--color-card-bg);
+  border-radius: 0.75rem; /* rounded-xl */
+  transition-property: transform, box-shadow;
+  transition-duration: 300ms;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background-color: var(--color-highlight);
+  color: #fffffe;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: opacity 200ms;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
 }

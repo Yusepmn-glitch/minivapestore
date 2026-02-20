@@ -1,0 +1,68 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "title": "OXVA Xlim Pro – Cherry Pink",
+            "description": "Pod system premium dengan daya hingga 30W, layar HD interaktif, dan airflow adjustable. Menghadirkan performa stabil untuk MTL maupun RDL dengan desain elegan warna Cherry Pink.",
+            "price": 350000,
+            "thumbnail": "/images/products/oxva.jpeg",
+            "category": "pod-system"
+        },
+        {
+            "id": 2,
+            "title": "Centaurus B80",
+            "description": "Mod compact bertenaga dengan chipset handal dan build quality solid. Dirancang untuk vaper yang menginginkan performa tinggi dalam bodi ergonomis dan modern.",
+            "price": 650000,
+            "thumbnail": "/images/products/centa.jpeg",
+            "category": "mod"
+        },
+        {
+            "id": 3,
+            "title": "Pod Y Chrome Silver FOOM x Never Too Lavish",
+            "description": "Pod eksklusif hasil kolaborasi FOOM x Never Too Lavish dengan finishing chrome silver premium. Menghadirkan performa konsisten, desain stylish, dan pengalaman vaping yang modern.",
+            "price": 285000,
+            "thumbnail": "/images/products/foom.jpeg",
+            "category": "pod-system"
+        },
+        {
+            "id": 4,
+            "title": "TRML T200",
+            "description": "Box mod lokal dengan desain maskulin dan konstruksi kokoh. Menawarkan output besar dan kestabilan daya, cocok untuk vaper yang mengutamakan kekuatan dan keandalan.",
+            "price": 550000,
+            "thumbnail": "/images/products/trml.jpeg",
+            "category": "mod"
+        },
+        {
+            "id": 5,
+            "title": "NIXX Filter Pod",
+            "description": "Pod system dengan filter khusus untuk sensasi hisapan menyerupai rokok. Ringkas, nyaman digunakan, dan ideal untuk transisi dari rokok ke vape.",
+            "price": 480000,
+            "thumbnail": "/images/products/podnix.jpeg",
+            "category": "pod-system"
+        },
+        {
+            "id": 6,
+            "title": "HOTCIG R99",
+            "description": "Mod single battery dengan desain futuristik dan performa responsif. Cocok untuk penggunaan harian dengan keseimbangan antara power, portabilitas, dan kenyamanan.",
+            "price": 400000,
+            "thumbnail": "/images/products/r99.jpeg",
+            "category": "mod"
+        },
+        {
+            "id": 7,
+            "title": "Hotcig R234 Pro Mod",
+            "description": "Mod dual battery legendaris dengan daya besar dan desain transparan ikonik. Memberikan performa maksimal untuk cloud chaser dan pengguna advanced.",
+            "price": 570000,
+            "thumbnail": "/images/products/r234.jpeg",
+            "category": "mod"
+        },
+        {
+            "id": 8,
+            "title": "Kendo Vape Cotton Gold Edition",
+            "description": "Kapas vape premium asal Jepang dengan daya serap tinggi dan ketahanan panas optimal. Menghasilkan rasa liquid lebih clean dan konsisten di setiap hisapan.",
+            "price": 90000,
+            "thumbnail": "/images/products/kapaskendo.jpeg",
+            "category": "kebutuhan"
+        }
+    ]
+}
